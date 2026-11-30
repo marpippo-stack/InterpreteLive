@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'it.interpretlive'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'it.interpretlive'
+        minSdk 23
+        targetSdk 28
+        versionCode 1
+        versionName '0.1-prototipo'
+    }
+}
+
+dependencies {
+    implementation 'com.google.mlkit:translate:17.0.3'
+}
